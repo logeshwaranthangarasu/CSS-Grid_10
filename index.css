@@ -64,8 +64,10 @@
     grid-row: 4;
 }
 .item11{
-    
+    grid-column: 3;
+    grid-row: 5;
 }
 .item12{
-
+    grid-column: 4;
+    grid-row: 5;
 }
